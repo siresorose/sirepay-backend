@@ -1,5 +1,6 @@
 const axios = require("axios");
 const { pool } = require("../db");
+console.log("BTC watcher pool:", !!pool);
 
 const API = "https://blockstream.info/api";
 const CONFIRMATIONS = Number(process.env.BTC_CONFIRMATIONS_REQUIRED || 3);
